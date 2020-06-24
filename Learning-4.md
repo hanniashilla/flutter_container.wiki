@@ -31,3 +31,7 @@ class MyApp extends StatelessWidget {
   }
 }
 ```
+### Penjelasan
+- property `margin` digunakan untuk memberikan jarak dari satu widget ke widget luarnya
+- property `padding` digunakan untuk memberikan jarak dari satu widget ke widget didalamnya
+- 
